@@ -4,7 +4,9 @@ A simple photo editor and video editor in one page. It runs in your browser, and
 
 ## Use it
 
-Download this folder and double-click `index.html`. There is nothing to install.
+**[Open Scrapcut](https://kojackoo.github.io/scrapcut/)** in your browser. There is nothing to install.
+
+To use it offline, download this folder and double-click `index.html`.
 
 **Photo**
 
